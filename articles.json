@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T22:17:12.290Z",
+  "updatedAt": "2026-12-21T01:31:42.128Z",
   "sources": {
     "zeit": {
       "name": "DIE ZEIT",
@@ -15,6 +15,81 @@
     }
   },
   "articles": [
+    {
+      "id": "zeit:https://www.zeit.de/news/2026-12/20/starship-testflug-abgesagt-problem-am-boden",
+      "source": "zeit",
+      "title": "Raumfahrt: Starship-Testflug abgesagt – Problem am Boden",
+      "summary": "",
+      "section": "News",
+      "publishedAt": "2026-12-21T00:01:36.000Z",
+      "url": "https://www.zeit.de/news/2026-12/20/starship-testflug-abgesagt-problem-am-boden",
+      "access": null,
+      "image": "https://img.zeit.de/news/2026-12/21/starship-testflug-abgesagt-problem-am-boden-image-group/original__640x360",
+      "free": true,
+      "archiveUrl": "https://archive.is/newest/https://www.zeit.de/news/2026-12/20/starship-testflug-abgesagt-problem-am-boden",
+      "saveUrl": "https://archive.is/?run=1&url=https%3A%2F%2Fwww.zeit.de%2Fnews%2F2026-12%2F20%2Fstarship-testflug-abgesagt-problem-am-boden",
+      "readUrl": "https://www.zeit.de/news/2026-12/20/starship-testflug-abgesagt-problem-am-boden"
+    },
+    {
+      "id": "ksta:https://www.ksta.de/politik/trump-wuenscht-parteikollegen-auf-den-trump-friedhof-1445060",
+      "source": "ksta",
+      "title": "Innerparteilicher Streit: Trump wünscht Parteikollegen auf den „TRUMP FRIEDHOF“",
+      "summary": "Donald Trump ist wütend – auf eigene Parteikollegen. Er veröffentlicht seine persönliche Giftliste.",
+      "section": "Politik",
+      "publishedAt": "2026-12-20T23:11:06.346Z",
+      "url": "https://www.ksta.de/politik/trump-wuenscht-parteikollegen-auf-den-trump-friedhof-1445060",
+      "access": "free",
+      "image": "https://image.ds.dumont.de/2026/12/20/3d638073-669d-4d1a-b245-6eec97c92939.jpg?w=2048&auto=format&q=75&format=auto",
+      "free": true,
+      "archiveUrl": "https://archive.is/newest/https://www.ksta.de/politik/trump-wuenscht-parteikollegen-auf-den-trump-friedhof-1445060",
+      "saveUrl": "https://archive.is/?run=1&url=https%3A%2F%2Fwww.ksta.de%2Fpolitik%2Ftrump-wuenscht-parteikollegen-auf-den-trump-friedhof-1445060",
+      "readUrl": "https://www.ksta.de/politik/trump-wuenscht-parteikollegen-auf-den-trump-friedhof-1445060"
+    },
+    {
+      "id": "zeit:https://www.zeit.de/news/2026-12/21/trump-wuenscht-parteikollegen-auf-den-trump-friedhof",
+      "source": "zeit",
+      "title": "Innerparteilicher Streit: Trump wünscht Parteikollegen auf den «TRUMP FRIEDHOF»",
+      "summary": "",
+      "section": "News",
+      "publishedAt": "2026-12-20T23:06:10.000Z",
+      "url": "https://www.zeit.de/news/2026-12/21/trump-wuenscht-parteikollegen-auf-den-trump-friedhof",
+      "access": null,
+      "image": "https://img.zeit.de/news/2026-12/21/trump-wuenscht-parteikollegen-auf-den-trump-friedhof-image-group/original__640x360",
+      "free": true,
+      "archiveUrl": "https://archive.is/newest/https://www.zeit.de/news/2026-12/21/trump-wuenscht-parteikollegen-auf-den-trump-friedhof",
+      "saveUrl": "https://archive.is/?run=1&url=https%3A%2F%2Fwww.zeit.de%2Fnews%2F2026-12%2F21%2Ftrump-wuenscht-parteikollegen-auf-den-trump-friedhof",
+      "readUrl": "https://www.zeit.de/news/2026-12/21/trump-wuenscht-parteikollegen-auf-den-trump-friedhof"
+    },
+    {
+      "id": "zeit:https://www.zeit.de/news/2026-12/20/was-geschah-am-21-dezember",
+      "source": "zeit",
+      "title": "Kalenderblatt: Was geschah am 21. Dezember?",
+      "summary": "",
+      "section": "News",
+      "publishedAt": "2026-12-20T22:55:04.000Z",
+      "url": "https://www.zeit.de/news/2026-12/20/was-geschah-am-21-dezember",
+      "access": null,
+      "image": "https://img.zeit.de/news/2026-12/20/was-geschah-am-21-dezember-image-group/original__640x360",
+      "free": true,
+      "archiveUrl": "https://archive.is/newest/https://www.zeit.de/news/2026-12/20/was-geschah-am-21-dezember",
+      "saveUrl": "https://archive.is/?run=1&url=https%3A%2F%2Fwww.zeit.de%2Fnews%2F2026-12%2F20%2Fwas-geschah-am-21-dezember",
+      "readUrl": "https://www.zeit.de/news/2026-12/20/was-geschah-am-21-dezember"
+    },
+    {
+      "id": "zeit:https://www.zeit.de/news/2026-12/20/29-jaehrige-bei-frontalzusammenstoss-lebensgefaehrlich-verletzt",
+      "source": "zeit",
+      "title": "Unfallbeteiligte verschwunden: 29-Jährige bei Frontalzusammenstoß lebensgefährlich verletzt",
+      "summary": "",
+      "section": "News",
+      "publishedAt": "2026-12-20T22:20:57.000Z",
+      "url": "https://www.zeit.de/news/2026-12/20/29-jaehrige-bei-frontalzusammenstoss-lebensgefaehrlich-verletzt",
+      "access": null,
+      "image": "https://img.zeit.de/news/2026-12/20/29-jaehrige-bei-frontalzusammenstoss-lebensgefaehrlich-verletzt-image-group/original__640x360",
+      "free": true,
+      "archiveUrl": "https://archive.is/newest/https://www.zeit.de/news/2026-12/20/29-jaehrige-bei-frontalzusammenstoss-lebensgefaehrlich-verletzt",
+      "saveUrl": "https://archive.is/?run=1&url=https%3A%2F%2Fwww.zeit.de%2Fnews%2F2026-12%2F20%2F29-jaehrige-bei-frontalzusammenstoss-lebensgefaehrlich-verletzt",
+      "readUrl": "https://www.zeit.de/news/2026-12/20/29-jaehrige-bei-frontalzusammenstoss-lebensgefaehrlich-verletzt"
+    },
     {
       "id": "zeit:https://www.zeit.de/news/2026-12/20/clemens-scheitert-bei-der-darts-wm-an-greaves",
       "source": "zeit",
@@ -46,19 +121,19 @@
       "readUrl": "https://www.zeit.de/news/2026-12/20/tennisstar-zverev-wird-sportler-des-jahres"
     },
     {
-      "id": "zeit:https://www.zeit.de/news/2026-12/20/starship-testflug-abgesagt-problem-am-boden",
-      "source": "zeit",
-      "title": "Raumfahrt: Starship-Testflug abgesagt – Problem am Boden",
-      "summary": "",
-      "section": "News",
-      "publishedAt": "2026-12-20T21:40:54.000Z",
-      "url": "https://www.zeit.de/news/2026-12/20/starship-testflug-abgesagt-problem-am-boden",
-      "access": null,
-      "image": "https://img.zeit.de/news/2026-12/20/starship-testflug-abgesagt-problem-am-boden-image-group/original__640x360",
+      "id": "ksta:https://www.ksta.de/kultur-medien/tatort-murot-und-das-gespenst-geister-ermittler-im-film-1445049",
+      "source": "ksta",
+      "title": "Krimi-Farce mit Ulrich Tukur: In welchen legendären Filmen ermittelte ein Geist?",
+      "summary": "Tatort „Murot und das Gespenst“ mit Ulrich Tukur und ein Überblick über ermittelnde Geister in Film und Serie.",
+      "section": "Kultur",
+      "publishedAt": "2026-12-20T21:21:28.346Z",
+      "url": "https://www.ksta.de/kultur-medien/tatort-murot-und-das-gespenst-geister-ermittler-im-film-1445049",
+      "access": "free",
+      "image": "https://image.ds.dumont.de/2026/12/20/f12c110a-0751-43da-b0f2-2c7f04f3e3e8.jpg?w=1600&auto=format&q=75&format=auto",
       "free": true,
-      "archiveUrl": "https://archive.is/newest/https://www.zeit.de/news/2026-12/20/starship-testflug-abgesagt-problem-am-boden",
-      "saveUrl": "https://archive.is/?run=1&url=https%3A%2F%2Fwww.zeit.de%2Fnews%2F2026-12%2F20%2Fstarship-testflug-abgesagt-problem-am-boden",
-      "readUrl": "https://www.zeit.de/news/2026-12/20/starship-testflug-abgesagt-problem-am-boden"
+      "archiveUrl": "https://archive.is/newest/https://www.ksta.de/kultur-medien/tatort-murot-und-das-gespenst-geister-ermittler-im-film-1445049",
+      "saveUrl": "https://archive.is/?run=1&url=https%3A%2F%2Fwww.ksta.de%2Fkultur-medien%2Ftatort-murot-und-das-gespenst-geister-ermittler-im-film-1445049",
+      "readUrl": "https://www.ksta.de/kultur-medien/tatort-murot-und-das-gespenst-geister-ermittler-im-film-1445049"
     },
     {
       "id": "zeit:https://www.zeit.de/news/2026-12/20/85-jaehriger-stirbt-bei-autounfall-im-rems-murr-kreis",
@@ -76,11 +151,26 @@
       "readUrl": "https://www.zeit.de/news/2026-12/20/85-jaehriger-stirbt-bei-autounfall-im-rems-murr-kreis"
     },
     {
+      "id": "ksta:https://www.ksta.de/sport/2-1-schalke-jubelt-im-abstiegskracher-gegen-gladbach-spaet-1445037",
+      "source": "ksta",
+      "title": "Fußball-Bundesliga: Schalke jubelt im Abstiegskracher gegen Gladbach spät",
+      "summary": "Der FC Schalke 04 bejubelt sein erstes Heim-Tor in dieser Saison, doch Borussia Mönchengladbach wehrt sich. Mit der letzten Aktion des Spiels schlägt Mertcan Ayhan für die Gastgeber zu.",
+      "section": "Sport",
+      "publishedAt": "2026-12-20T21:03:40.040Z",
+      "url": "https://www.ksta.de/sport/2-1-schalke-jubelt-im-abstiegskracher-gegen-gladbach-spaet-1445037",
+      "access": "free",
+      "image": "https://image.ds.dumont.de/2026/12/20/4dab0b11-68fa-4264-a78c-20ce1ca51741.jpg?w=2048&auto=format&q=75&format=auto",
+      "free": true,
+      "archiveUrl": "https://archive.is/newest/https://www.ksta.de/sport/2-1-schalke-jubelt-im-abstiegskracher-gegen-gladbach-spaet-1445037",
+      "saveUrl": "https://archive.is/?run=1&url=https%3A%2F%2Fwww.ksta.de%2Fsport%2F2-1-schalke-jubelt-im-abstiegskracher-gegen-gladbach-spaet-1445037",
+      "readUrl": "https://www.ksta.de/sport/2-1-schalke-jubelt-im-abstiegskracher-gegen-gladbach-spaet-1445037"
+    },
+    {
       "id": "ksta:https://www.ksta.de/kultur-medien/haftbefehl-und-reinhard-meys-in-meinem-garten-1-1444152",
       "source": "ksta",
       "title": "Comeback nach Doku-Szene: Rapper Haftbefehl macht Reinhard Meys „In meinem Garten“ wieder populär",
       "summary": "Rapper Haftbefehl bringt Reinhard Meys Song „In meinem Garten“ aus dem Jahr 1970 zurück in die Charts.",
-      "section": "Panorama",
+      "section": "Kultur",
       "publishedAt": "2026-12-20T21:00:24.429Z",
       "url": "https://www.ksta.de/kultur-medien/haftbefehl-und-reinhard-meys-in-meinem-garten-1-1444152",
       "access": "free",
@@ -196,6 +286,21 @@
       "readUrl": "https://www.ksta.de/politik/nrw-politik/nrw-schiebt-143-asylbewerber-per-charterflug-ab-1-1444096"
     },
     {
+      "id": "ksta:https://www.ksta.de/sport/halbzeit-debakel-dhb-frauen-verpassen-historisches-em-gold-1445021",
+      "source": "ksta",
+      "title": "DHB-Team geht unter: Halbzeit-Debakel: DHB-Frauen verpassen historisches EM-Gold",
+      "summary": "Desaströse 30 Minuten kosten Deutschlands Handballerinnen gegen Frankreich den historischen Gold-Coup – und drei Direkttickets. Silber ist dennoch ihr größter EM-Erfolg seit 32 Jahren.",
+      "section": "Sport",
+      "publishedAt": "2026-12-20T19:09:04.318Z",
+      "url": "https://www.ksta.de/sport/halbzeit-debakel-dhb-frauen-verpassen-historisches-em-gold-1445021",
+      "access": "free",
+      "image": "https://image.ds.dumont.de/2026/12/20/f5b4b379-a301-4db8-b8ef-4898fa5ceac7.jpg?w=2048&auto=format&q=75&format=auto",
+      "free": true,
+      "archiveUrl": "https://archive.is/newest/https://www.ksta.de/sport/halbzeit-debakel-dhb-frauen-verpassen-historisches-em-gold-1445021",
+      "saveUrl": "https://archive.is/?run=1&url=https%3A%2F%2Fwww.ksta.de%2Fsport%2Fhalbzeit-debakel-dhb-frauen-verpassen-historisches-em-gold-1445021",
+      "readUrl": "https://www.ksta.de/sport/halbzeit-debakel-dhb-frauen-verpassen-historisches-em-gold-1445021"
+    },
+    {
       "id": "ksta:https://www.ksta.de/panorama/horror-unfall-auf-a61-86-jaehriger-geisterfahrer-zwei-tote-1445026",
       "source": "ksta",
       "title": "Autobahn mehrere Stunden gesperrt: 86-jähriger Geisterfahrer: Zwei Tote auf A61",
@@ -224,21 +329,6 @@
       "archiveUrl": "https://archive.is/newest/https://www.ksta.de/kultur-medien/ofenkastanien-statt-fleisch-so-feiert-zarrella-weihnachten-1-1444150",
       "saveUrl": "https://archive.is/?run=1&url=https%3A%2F%2Fwww.ksta.de%2Fkultur-medien%2Fofenkastanien-statt-fleisch-so-feiert-zarrella-weihnachten-1-1444150",
       "readUrl": "https://www.ksta.de/kultur-medien/ofenkastanien-statt-fleisch-so-feiert-zarrella-weihnachten-1-1444150"
-    },
-    {
-      "id": "ksta:https://www.ksta.de/sport/halbzeit-debakel-dhb-frauen-verpassen-historisches-em-gold-1445021",
-      "source": "ksta",
-      "title": "DHB-Team geht unter: Halbzeit-Debakel: DHB-Frauen verpassen historisches EM-Gold",
-      "summary": "Desaströse 30 Minuten kosten Deutschlands Handballerinnen gegen Frankreich den historischen Gold-Coup – und drei Direkttickets. Silber ist dennoch ihr größter EM-Erfolg seit 32 Jahren.",
-      "section": "Sport",
-      "publishedAt": "2026-12-20T18:41:01.798Z",
-      "url": "https://www.ksta.de/sport/halbzeit-debakel-dhb-frauen-verpassen-historisches-em-gold-1445021",
-      "access": "free",
-      "image": "https://image.ds.dumont.de/2026/12/20/048b2e06-083e-4c56-b9c4-ae0bf071c4ba.jpg?w=2048&auto=format&q=75&format=auto",
-      "free": true,
-      "archiveUrl": "https://archive.is/newest/https://www.ksta.de/sport/halbzeit-debakel-dhb-frauen-verpassen-historisches-em-gold-1445021",
-      "saveUrl": "https://archive.is/?run=1&url=https%3A%2F%2Fwww.ksta.de%2Fsport%2Fhalbzeit-debakel-dhb-frauen-verpassen-historisches-em-gold-1445021",
-      "readUrl": "https://www.ksta.de/sport/halbzeit-debakel-dhb-frauen-verpassen-historisches-em-gold-1445021"
     },
     {
       "id": "zeit:https://www.zeit.de/news/2026-12/20/mahnwache-fuer-zum-abschuss-freigegebenen-wolf",
@@ -5204,66 +5294,6 @@
       "archiveUrl": "https://archive.is/newest/https://www.ksta.de/politik/eu-verhandelt-mit-ukraine-jetzt-auch-ueber-landwirtschaft-1443541",
       "saveUrl": "https://archive.is/?run=1&url=https%3A%2F%2Fwww.ksta.de%2Fpolitik%2Feu-verhandelt-mit-ukraine-jetzt-auch-ueber-landwirtschaft-1443541",
       "readUrl": "https://www.ksta.de/politik/eu-verhandelt-mit-ukraine-jetzt-auch-ueber-landwirtschaft-1443541"
-    },
-    {
-      "id": "ksta:https://www.ksta.de/ratgeber/falsche-bankmitarbeiter-rufen-an-und-wollen-girocard-abholen-1443534",
-      "source": "ksta",
-      "title": "Karte weg, Geld weg: Falsche Bankmitarbeiter rufen an und wollen Girocard abholen",
-      "summary": "Die Polizei will angeblich Ersparnisse vor Einbrechern sichern, vermeintliche Enkel in Not brauchen Geld: Das sind typische Betrugsmaschen am Telefon – aber auch den Hausbank-Trick sollten Sie kennen.",
-      "section": "Panorama",
-      "publishedAt": "2026-12-18T12:24:56.737Z",
-      "url": "https://www.ksta.de/ratgeber/falsche-bankmitarbeiter-rufen-an-und-wollen-girocard-abholen-1443534",
-      "access": "free",
-      "image": "https://image.ds.dumont.de/2026/12/18/7e8d7e5f-8c2f-4656-8913-e861248ffebe.jpg?w=2048&auto=format&q=75&format=auto",
-      "free": true,
-      "archiveUrl": "https://archive.is/newest/https://www.ksta.de/ratgeber/falsche-bankmitarbeiter-rufen-an-und-wollen-girocard-abholen-1443534",
-      "saveUrl": "https://archive.is/?run=1&url=https%3A%2F%2Fwww.ksta.de%2Fratgeber%2Ffalsche-bankmitarbeiter-rufen-an-und-wollen-girocard-abholen-1443534",
-      "readUrl": "https://www.ksta.de/ratgeber/falsche-bankmitarbeiter-rufen-an-und-wollen-girocard-abholen-1443534"
-    },
-    {
-      "id": "ksta:https://www.ksta.de/kultur-medien/koeln-suerth-quereinsteigerinnen-retten-buchhandlung-1442859",
-      "source": "ksta",
-      "title": "Quereinsteigerinnen in Köln-Sürth: Wie Buchhandlungen sich neu erfinden",
-      "summary": "Zwei Quereinsteigerinnen übernehmen eine Buchhandlung in Köln-Sürth und wollen das Geschäft mit Veranstaltungen und Workshops neu ausrichten.",
-      "section": "Kultur",
-      "publishedAt": "2026-12-18T12:16:49.947Z",
-      "url": "https://www.ksta.de/kultur-medien/koeln-suerth-quereinsteigerinnen-retten-buchhandlung-1442859",
-      "access": "free",
-      "image": "https://image.ds.dumont.de/2026/12/17/928d1105-fc18-4e00-ae9f-a565c996ba4e.jpg?w=4000&auto=format&q=75&format=auto",
-      "free": true,
-      "archiveUrl": "https://archive.is/newest/https://www.ksta.de/kultur-medien/koeln-suerth-quereinsteigerinnen-retten-buchhandlung-1442859",
-      "saveUrl": "https://archive.is/?run=1&url=https%3A%2F%2Fwww.ksta.de%2Fkultur-medien%2Fkoeln-suerth-quereinsteigerinnen-retten-buchhandlung-1442859",
-      "readUrl": "https://www.ksta.de/kultur-medien/koeln-suerth-quereinsteigerinnen-retten-buchhandlung-1442859"
-    },
-    {
-      "id": "ksta:https://www.ksta.de/politik/bundesrat-beschliesst-pruefung-von-afd-verbotsverfahren-1443373",
-      "source": "ksta",
-      "title": "„Schutz der Demokratie“: Kommission soll AfD-Verbot prüfen – Bundesrat stimmt zu",
-      "summary": "Der Bundesrat will die Möglichkeiten für ein AfD-Verbot durch eine Arbeitsgruppe prüfen lassen. Zwölf Länder stimmten für den entsprechenden Antrag.",
-      "section": "Politik",
-      "publishedAt": "2026-12-18T12:14:26.134Z",
-      "url": "https://www.ksta.de/politik/bundesrat-beschliesst-pruefung-von-afd-verbotsverfahren-1443373",
-      "access": "free",
-      "image": "https://image.ds.dumont.de/2026/12/18/7ca876dd-e692-4922-962c-f096bbe42090.jpg?w=2048&auto=format&q=75&format=auto",
-      "free": true,
-      "archiveUrl": "https://archive.is/newest/https://www.ksta.de/politik/bundesrat-beschliesst-pruefung-von-afd-verbotsverfahren-1443373",
-      "saveUrl": "https://archive.is/?run=1&url=https%3A%2F%2Fwww.ksta.de%2Fpolitik%2Fbundesrat-beschliesst-pruefung-von-afd-verbotsverfahren-1443373",
-      "readUrl": "https://www.ksta.de/politik/bundesrat-beschliesst-pruefung-von-afd-verbotsverfahren-1443373"
-    },
-    {
-      "id": "ksta:https://www.ksta.de/politik/tel-aviv-rechtes-buendnis-mobilisiert-gegen-eisenkot-1443523",
-      "source": "ksta",
-      "title": "Machtwechsel in Israel: Tel Aviv: Rechtes Bündnis mobilisiert gegen Eisenkot",
-      "summary": "Trotz rassistischer Übergriffe und Straßenblockaden mit Dutzenden Festnahmen hält Israels rechte Opposition an einer Großdemo in Tel Aviv fest. Ein Blatt warnt vor einem Klima aus Hass und Gewalt.",
-      "section": "Politik",
-      "publishedAt": "2026-12-18T12:13:53.284Z",
-      "url": "https://www.ksta.de/politik/tel-aviv-rechtes-buendnis-mobilisiert-gegen-eisenkot-1443523",
-      "access": "free",
-      "image": "https://image.ds.dumont.de/2026/12/18/ac3ffa5f-0a9d-46b6-b65d-c88007ad02a8.jpg?w=2048&auto=format&q=75&format=auto",
-      "free": true,
-      "archiveUrl": "https://archive.is/newest/https://www.ksta.de/politik/tel-aviv-rechtes-buendnis-mobilisiert-gegen-eisenkot-1443523",
-      "saveUrl": "https://archive.is/?run=1&url=https%3A%2F%2Fwww.ksta.de%2Fpolitik%2Ftel-aviv-rechtes-buendnis-mobilisiert-gegen-eisenkot-1443523",
-      "readUrl": "https://www.ksta.de/politik/tel-aviv-rechtes-buendnis-mobilisiert-gegen-eisenkot-1443523"
     }
   ]
 }
